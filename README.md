@@ -115,28 +115,28 @@ Repositorio de ejercicios de programación en Java, organizados por temas.
 
 | Nombre | Descripción |
 |---|---|
-| [impar100a.java](/Tema%207/impar100a.java) | Muestra en orden ascendente los números impares comprendidos entre 1 y 100 con array. |
-| [p100a.java](/Tema%207/p100a.java) | Muestra los números comprendidos entre 1 y 100 con array. |
-| [p100d.java](/Tema%207/p100d.java) | Muestra en orden ascendente los números comprendidos entre 1 y 100 con array. |
-| [pares100a.java](/Tema%207/pares100a.java) |Muestra en orden ascendente los números pares comprendidos entre 1 y 100 con array. |
-| [primos100a.java](/Tema%207/primos100a.java) | Muestra los números primos comprendidos entre 1 y 100 con array. |
-| [t10a.java](/Tema%207/t10a.java) | Muestra 10 números dados por el usuario en orden inverso y utilizando array.|
-| [t10aems.java](/Tema%207/t10aems.java) | Muestra la suma, resta, multiplicación y división de 10 números dados por el usuario utilizando array. |
-| [sp100.java](/Tema%207/sp100.java) | Muestra los primeros 100 números pares y su suma, utilizando array. |
-| [t10m.java](/Tema%207/t10m.java) | Muestra la media de 10 números dados por el usuario, utilizando array. |
-| [t10fa.java](/Tema%207/t10fa.java) | Muestra en orden ascendente 10 números dados por teclado. |
-| [t10div.java](/Tema%207/t10div.java) | Muestra 10 numeros en pantalla almacenado en un solo array, el cual es el almacenamiento de dos arrays que almacenan 5 números de 10 números dado por el usuario almacenado en otro array . |
-| [t5v.java](/Tema%207/t5v.java) | Muestra los números de un array el cual copia los números del array que almacena 5 números introducidos por el usuario multiplicados por 2. |
-| [t5v1.java](/Tema%207/t5v1.java) | Muestra un array con los numeros ordenados, el cual es una copia de otro array que copia y multiplica por 2 el array que contiene los números introducidos por el usuario. |
-| [cadrever.java](/Tema%207/cadrever.java) | Muestra una cadena introducida al reves. |
-| [A20nc.java](/Tema%207/A20nc.java) | Muestra la posición en la que esta dicho número en el array. |
-| [cvocal.java](/Tema%207/cvocal.java) | Muestra cuantas vocales tiene una cadena introducida por el usuario. |
-| [cmayus.java](/Tema%207/cmayus.java) | Muestra cuantas mayúsculas tiene una cadena introducida por el usuario. |
-| [Tienda.java](/Tema%207/Tienda.java) | Muestra un menu de gestion de datos de stock de una tienda de combustible, donde se podra dar de alta un producto nuevo, buscar un producto por su nombre y modificar el stock jutno con el precio del producto. |
-| [P5.java](/Tema%207/P5.java) | Muestra los números de un array ordenados, sin importar si son números negativos. |
-| [EmpleadoH.java](/Tema%207/EmpleadoH.java) | Muestra cuanto cobra cada empleado segun sus horas trabajadas. |
-| [ContarVocalesAle.java](/Tema%207/ContarVocalesAle.java) | Muestra cuantas veces se ha repetido cada vocal de 100 caracteres generados aleatoriamente. |
-| [Cesar.java](/Tema%207/Cesar.java) | Muestra un menu donde puedes encriptar y desencriptar una cadena dada por el usuario. |
+| [impar100a.java](Tema%207/impar100a.java) | Muestra en orden ascendente los números impares comprendidos entre 1 y 100 con array. |
+| [p100a.java](Tema%207/p100a.java) | Muestra los números comprendidos entre 1 y 100 con array. |
+| [p100d.java](Tema%207/p100d.java) | Muestra en orden ascendente los números comprendidos entre 1 y 100 con array. |
+| [pares100a.java](Tema%207/pares100a.java) | Muestra en orden ascendente los números pares comprendidos entre 1 y 100 con array. |
+| [primos100a.java](Tema%207/primos100a.java) | Muestra los números primos comprendidos entre 1 y 100 con array. |
+| [t10a.java](Tema%207/t10a.java) | Muestra 10 números dados por el usuario en orden inverso y utilizando array. |
+| [t10aems.java](Tema%207/t10aems.java) | Muestra la suma, resta, multiplicación y división de 10 números dados por el usuario utilizando array. |
+| [sp100.java](Tema%207/sp100.java) | Muestra los primeros 100 números pares y su suma, utilizando array. |
+| [t10m.java](Tema%207/t10m.java) | Muestra la media de 10 números dados por el usuario, utilizando array. |
+| [t10fa.java](Tema%207/t10fa.java) | Muestra en orden ascendente 10 números dados por teclado. |
+| [t10div.java](Tema%207/t10div.java) | Muestra 10 números en pantalla almacenados en un solo array, que combina dos arrays que almacenan 5 números cada uno introducidos por el usuario. |
+| [t5v.java](Tema%207/t5v.java) | Muestra los números de un array que copia los números de otro array multiplicados por 2. |
+| [t5v1.java](Tema%207/t5v1.java) | Muestra un array con los números ordenados, que es una copia de otro array cuyos números se multiplican por 2. |
+| [cadrever.java](Tema%207/cadrever.java) | Muestra una cadena introducida al revés. |
+| [A20nc.java](Tema%207/A20nc.java) | Muestra la posición en la que está dicho número en el array. |
+| [cvocal.java](Tema%207/cvocal.java) | Muestra cuántas vocales tiene una cadena introducida por el usuario. |
+| [cmayus.java](Tema%207/cmayus.java) | Muestra cuántas mayúsculas tiene una cadena introducida por el usuario. |
+| [Tienda.java](Tema%207/Tienda.java) | Muestra un menú de gestión de datos de stock de una tienda de combustible, donde se puede dar de alta un producto, buscarlo por su nombre y modificar su stock y precio. |
+| [P5.java](Tema%207/P5.java) | Muestra los números de un array ordenados, incluidos los negativos. |
+| [EmpleadoH.java](Tema%207/EmpleadoH.java) | Muestra cuánto cobra cada empleado según sus horas trabajadas. |
+| [ContarVocalesAle.java](Tema%207/ContarVocalesAle.java) | Muestra cuántas veces se ha repetido cada vocal de 100 caracteres generados aleatoriamente. |
+| [Cesar.java](Tema%207/Cesar.java) | Muestra un menú donde puedes encriptar y desencriptar una cadena dada por el usuario. |
 | [1.java](/Tema%207/1.java) | Pendiente de completar. |
 
 ## Tema 8 - Matrices Multidimensionales
