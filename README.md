@@ -130,17 +130,14 @@ Repositorio de ejercicios de programación en Java, organizados por temas.
 | [t5v1.java](/Tema%207/t5v1.java) | Muestra un array con los numeros ordenados, el cual es una copia de otro array que copia y multiplica por 2 el array que contiene los números introducidos por el usuario. |
 | [cadrever.java](/Tema%207/cadrever.java) | Muestra una cadena introducida al reves. |
 | [A20nc.java](/Tema%207/A20nc.java) | Muestra la posición en la que esta dicho número en el array. |
+| [cvocal.java](/Tema%207/cvocal.java) | Muestra cuantas vocales tiene una cadena introducida por el usuario. |
+| [cmayus.java](/Tema%207/cmayus.java) | Muestra cuantas mayúsculas tiene una cadena introducida por el usuario. |
+| [Tienda.java](/Tema%207/Tienda.java) | Muestra un menu de gestion de datos de stock de una tienda de combustible, donde se podra dar de alta un producto nuevo, buscar un producto por su nombre y modificar el stock jutno con el precio del producto. |
+| [P5.java](/Tema%207/P5.java) | Muestra los números de un array ordenados, sin importar si son números negativos. |
+| [EmpleadoH.java](/Tema%207/EmpleadoH.java) | Muestra cuanto cobra cada empleado segun sus horas trabajadas. |
+| [ContarVocalesAle.java](/Tema%207/ContarVocalesAle.java) | Muestra cuantas veces se ha repetido cada vocal de 100 caracteres generados aleatoriamente. |
+| [Cesar.java](/Tema%207/Cesar.java) | Muestra un menu donde puedes encriptar y desencriptar una cadena dada por el usuario. |
 | [1.java](/Tema%207/1.java) | Pendiente de completar. |
-| [1.java](/Tema%207/1.java) | Pendiente de completar. |
-| [1.java](/Tema%207/1.java) | Pendiente de completar. |
-| [1.java](/Tema%207/1.java) | Pendiente de completar. |
-| [1.java](/Tema%207/1.java) | Pendiente de completar. |
-| [1.java](/Tema%207/1.java) | Pendiente de completar. |
-| [1.java](/Tema%207/1.java) | Pendiente de completar. |
-| [1.java](/Tema%207/1.java) | Pendiente de completar. |
-| [1.java](/Tema%207/1.java) | Pendiente de completar. |
-
-
 
 ## Tema 8 - Matrices Multidimensionales
 
