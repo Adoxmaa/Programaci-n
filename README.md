@@ -113,31 +113,32 @@ Repositorio de ejercicios de programación en Java, organizados por temas.
 
 ## Tema 7 - Matrices Unidimensionales
 
-| Nombre | Descripción |
-|---|---|
-| [impar100a.java](Tema%207/impar100a.java) | Muestra en orden ascendente los números impares comprendidos entre 1 y 100 con array. |
-| [p100a.java](Tema%207/p100a.java) | Muestra los números comprendidos entre 1 y 100 con array. |
-| [p100d.java](Tema%207/p100d.java) | Muestra en orden ascendente los números comprendidos entre 1 y 100 con array. |
-| [pares100a.java](Tema%207/pares100a.java) | Muestra en orden ascendente los números pares comprendidos entre 1 y 100 con array. |
-| [primos100a.java](Tema%207/primos100a.java) | Muestra los números primos comprendidos entre 1 y 100 con array. |
-| [t10a.java](Tema%207/t10a.java) | Muestra 10 números dados por el usuario en orden inverso y utilizando array. |
-| [t10aems.java](Tema%207/t10aems.java) | Muestra la suma, resta, multiplicación y división de 10 números dados por el usuario utilizando array. |
-| [sp100.java](Tema%207/sp100.java) | Muestra los primeros 100 números pares y su suma, utilizando array. |
-| [t10m.java](Tema%207/t10m.java) | Muestra la media de 10 números dados por el usuario, utilizando array. |
-| [t10fa.java](Tema%207/t10fa.java) | Muestra en orden ascendente 10 números dados por teclado. |
-| [t10div.java](Tema%207/t10div.java) | Muestra 10 números en pantalla almacenados en un solo array, que combina dos arrays que almacenan 5 números cada uno introducidos por el usuario. |
-| [t5v.java](Tema%207/t5v.java) | Muestra los números de un array que copia los números de otro array multiplicados por 2. |
-| [t5v1.java](Tema%207/t5v1.java) | Muestra un array con los números ordenados, que es una copia de otro array cuyos números se multiplican por 2. |
-| [cadrever.java](Tema%207/cadrever.java) | Muestra una cadena introducida al revés. |
-| [A20nc.java](Tema%207/A20nc.java) | Muestra la posición en la que está dicho número en el array. |
-| [cvocal.java](Tema%207/cvocal.java) | Muestra cuántas vocales tiene una cadena introducida por el usuario. |
-| [cmayus.java](Tema%207/cmayus.java) | Muestra cuántas mayúsculas tiene una cadena introducida por el usuario. |
-| [Tienda.java](Tema%207/Tienda.java) | Muestra un menú de gestión de datos de stock de una tienda de combustible, donde se puede dar de alta un producto, buscarlo por su nombre y modificar su stock y precio. |
-| [P5.java](Tema%207/P5.java) | Muestra los números de un array ordenados, incluidos los negativos. |
-| [EmpleadoH.java](Tema%207/EmpleadoH.java) | Muestra cuánto cobra cada empleado según sus horas trabajadas. |
-| [ContarVocalesAle.java](Tema%207/ContarVocalesAle.java) | Muestra cuántas veces se ha repetido cada vocal de 100 caracteres generados aleatoriamente. |
-| [Cesar.java](Tema%207/Cesar.java) | Muestra un menú donde puedes encriptar y desencriptar una cadena dada por el usuario. |
-| [1.java](/Tema%207/1.java) | Pendiente de completar. |
+| Nº | Nombre | Descripción |
+|---|---|---|
+| 1 | [p100a.java](Tema%207/p100a.java) | Muestra en orden ascendente los 100 primeros números enteros utilizando array. |
+| 2 | [p100d.java](Tema%207/p100d.java) | Muestra en orden descendente los 100 primeros números enteros utilizando array. |
+| 3 | [pares100a.java](Tema%207/pares100a.java) | Muestra en orden ascendente los números pares comprendidos entre 1 y 100 con array. |
+| 4 | [impar100a.java](Tema%207/impar100a.java) | Muestra en orden ascendente los números impares comprendidos entre 1 y 100 con array. |
+| 5 | [primos100a.java](Tema%207/primos100a.java) | Muestra en orden ascendente los números primos comprendidos entre 1 y 100 con array, usando un método que indica si un número es primo. |
+| 6 | [t10a.java](Tema%207/t10a.java) | Muestra 10 números dados por el usuario en orden inverso utilizando array. |
+| 7 | [t10aems.java](Tema%207/t10aems.java) | Muestra la suma, resta, multiplicación y división de 10 números dados por el usuario utilizando array. |
+| 8 | [sp100.java](Tema%207/sp100.java) | Muestra los 100 primeros números pares y su suma, utilizando array. |
+| 9 | [t10m.java](Tema%207/t10m.java) | Muestra la media de 10 números dados por el usuario, utilizando array. |
+| 10 | [t10fa.java](Tema%207/t10fa.java) | Muestra en orden ascendente 10 números dados por el usuario. |
+| 11 | [t10div.java](Tema%207/t10div.java) | Muestra 10 números almacenados en un solo array, que combina dos arrays de 5 números cada uno introducidos por el usuario. |
+| 12 | [t5v.java](Tema%207/t5v.java) | Muestra los números de un array que copia los de otro array multiplicados por 2. |
+| 13 | [t5v1.java](Tema%207/t5v1.java) | Muestra ordenados los números de un tercer array que une el array original y su copia multiplicada por 2. |
+| 14 | [P5.java](Tema%207/P5.java) | Muestra ordenados los números de un array, incluidos los negativos. |
+| 15 | [A20nc.java](Tema%207/A20nc.java) | Rellena un array con 20 números y muestra la posición de un número concreto buscado por el usuario. |
+| 16 | [cadrever.java](Tema%207/cadrever.java) | Muestra al revés una cadena introducida por el usuario. |
+| 17 | [cvocal.java](Tema%207/cvocal.java) | Muestra cuántas vocales tiene una cadena introducida por el usuario. |
+| 18 | [cmayus.java](Tema%207/cmayus.java) | Muestra cuántas mayúsculas tiene una cadena introducida por el usuario. |
+| 19 | [Cesar.java](Tema%207/Cesar.java) | Muestra un menú donde se puede encriptar y desencriptar una cadena con el cifrado del César. |
+| 20 | [ContarVocalesAle.java](Tema%207/ContarVocalesAle.java) | Muestra cuántas veces aparece cada vocal en 100 caracteres generados aleatoriamente. |
+| 21 | [EmpleadoH.java](Tema%207/EmpleadoH.java) | Muestra cuánto cobra cada uno de los 30 empleados según sus horas trabajadas. |
+| 22 | [EmpleadoMaxMin.java](Tema%207/EmpleadoMaxMin.java) | Muestra el empleado que más gana y el que menos gana según sus horas trabajadas. |
+| 23 | [Tienda.java](Tema%207/Tienda.java) | Muestra un menú de gestión de stock de una tienda de comestibles, donde se puede dar de alta un producto, buscarlo por su nombre y modificar su stock y precio. |
+| 24 | [Notas.java](Tema%207/Notas.java) | Muestra un menú de gestión de las notas de 20 alumnos: buscar alumno, modificar nota, media total, media de las menores de 5, y alumnos con mejor y peor nota. |
 
 ## Tema 8 - Matrices Multidimensionales
 
