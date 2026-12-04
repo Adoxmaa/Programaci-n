@@ -18,7 +18,6 @@ public class Matriz9 {
             { 3, 2, 1 } };
     public static int[][] matrizResultado = new int[3][3];
 
-
     public static int[][] multiplicarMatrices() {
         for (int i = 0; i < 3; i++) {
             for (int j = 0; j < 3; j++) {
@@ -28,34 +27,30 @@ public class Matriz9 {
         return matrizResultado;
     }
 
+    public static void mostrarMatriz(int[][] matriz) {
+        for (int i = 0; i < 3; i++) {
+            for (int j = 0; j < 3; j++) {
+                System.out.printf("%2d ", matriz[i][j]);
+            }
+            System.out.println();
+        }
+    }
 
     public static void main(String[] arg) {
-multiplicarMatrices();
 
-        // mostrar matriz 1
-        System.out.println("Matriz 1: ");
-        for (int i = 0; i < 3; i++) {
-            for (int j = 0; j < 3; j++) {
-                System.out.printf("%2d ", matriz1[i][j]);
-            }
-            System.out.println();
-        }
-        // mostrar matriz 2
-        System.out.println("Matriz 2: ");
-        for (int i = 0; i < 3; i++) {
-            for (int j = 0; j < 3; j++) {
-                System.out.printf("%2d ", matriz2[i][j]);
-            }
-            System.out.println();
-        }
-        // mostrar matriz resultado
-        System.out.println("Matriz resultado: ");
-        for (int i = 0; i < 3; i++) {
-            for (int j = 0; j < 3; j++) {
-                System.out.printf("%2d ", matrizResultado[i][j]);
-            }
-            System.out.println();
-        }
+        multiplicarMatrices();
+
+        System.out.println("   Matriz 1:");
+        System.out.println("|------------|");
+        mostrarMatriz(matriz1);
+
+        System.out.println("   Matriz 2:");
+        System.out.println("|------------|");
+        mostrarMatriz(matriz2);
+
+        System.out.println("  Matriz resultado:");
+        System.out.println("|-------------------|");
+        mostrarMatriz(matrizResultado);
 
     }
 }
