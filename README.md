@@ -144,15 +144,15 @@ Repositorio de ejercicios de programación en Java, organizados por temas.
 
 | Nombre | Descripción |
 |---|---|
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
-| [1.java](/Tema%208/1.java) | Pendiente de completar. |
+| [Matriz1.java](/Tema%208/Matriz1.java) | Pide las dimensiones y los valores enteros de una matriz al usuario para luego imprimirla completa en pantalla. |
+| [Matriz2.java](/Tema%208/Matriz2.java) | Solicita rellenar una matriz de 4 × 5 con enteros y muestra la suma total de sus valores. |
+| [Matriz3.java](/Tema%208/Matriz3.java) | Pide una matriz de 3 × 4 e identifica sus valores máximo y mínimo junto con sus coordenadas de fila y columna. |
+| [Matriz4.java](/Tema%208/Matriz4.java) | Calcula y muestra la suma de cada fila, de cada columna y el total general de una matriz de 4 × 4. |
+| [Matriz5.java](/Tema%208/Matriz5.java) | Solicita una matriz de 3 × 4 y genera una nueva intercambiando sus filas por sus columnas.. |
+| [Matriz6.java](/Tema%208/Matriz6.java) | Extrae y suma los elementos de ambas diagonales a partir de una matriz cuadrada de 5 × 5. |
+| [Matriz7.java](/Tema%208/Matriz7.java) | Verifica si una matriz de 4 × 4 tiene elementos idénticos en posiciones opuestas respecto a su diagonal principal. |
+| [Matriz8.java](/Tema%208/Matriz8.java) | Genera una matriz aleatoria de 5 × 5 (del 1 al 100) y muestra el conteo de pares, impares y el porcentaje de pares. |
+| [Matriz9.java](/Tema%208/Matriz9.java) | Pide dos matrices de 3 × 3, calcula su producto matricial y muestra tanto las matrices originales como el resultado. |
+| [Matriz1.java](/Tema%208/Matriz1.java) | Pendiente de completar. |
+| [Matriz1.java](/Tema%208/Matriz1.java) | Pendiente de completar. |
 
