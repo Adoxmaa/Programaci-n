@@ -10,7 +10,7 @@ Repositorio de ejercicios de programación en Java, organizados por temas.
 * [Tema 5 - Bucles](#tema-5---bucles)
 * [Tema 6 - Métodos](#tema-6---métodos)
 * [Tema 7 - Matrices Unidimensionales](#tema-7---Matrices-Unidimensionales)
-* [Tema 8 - Matrices Multidimensionales](#tema-6---Matrices-Multidimensionales)
+* [Tema 8 - Matrices Multidimensionales](#tema-8---matrices-multidimensionales)
 
 ---
 
