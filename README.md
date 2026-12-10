@@ -153,6 +153,6 @@ Repositorio de ejercicios de programación en Java, organizados por temas.
 | [Matriz7.java](/Tema%208/Matriz7.java) | Verifica si una matriz de 4 × 4 tiene elementos idénticos en posiciones opuestas respecto a su diagonal principal. |
 | [Matriz8.java](/Tema%208/Matriz8.java) | Genera una matriz aleatoria de 5 × 5 (del 1 al 100) y muestra el conteo de pares, impares y el porcentaje de pares. |
 | [Matriz9.java](/Tema%208/Matriz9.java) | Pide dos matrices de 3 × 3, calcula su producto matricial y muestra tanto las matrices originales como el resultado. |
-| [Matriz1.java](/Tema%208/Matriz1.java) | Pendiente de completar. |
+| [TresEnRaya.java](/Tema%208/TresEnRaya.java) | Muestra el juego de tres en raya para dos jugadores en un tablero de 3 × 3, alternando turnos, mostrando el estado tras cada jugada y detectando victorias o empates. |
 | [Matriz1.java](/Tema%208/Matriz1.java) | Pendiente de completar. |
 
