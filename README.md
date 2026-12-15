@@ -3,6 +3,7 @@
 Repositorio de ejercicios de programación en Java, organizados por temas.
 
 ## Índice
+* [Proyectos](#Proyectos)
 * [Tema 1 - Introducción a las computadoras, a los programas y Java](#tema-1---introducción-a-las-computadoras-a-los-programas-y-java)
 * [Tema 2 - Programación elemental](#tema-2---programación-elemental)
 * [Tema 3 - Selecciones](#tema-3---selecciones)
